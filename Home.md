@@ -47,27 +47,26 @@ _**Nota**: en caso de que el puerto se encuentre ocupado seleccionar otro._
 
 
 
-####  - ***Interfaz moderna y minimalista.***
+***Interfaz moderna y minimalista.***
 <div align="center">
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/9c209d8b-94b3-4dcc-9da6-778ab18d1da5">
 </div>
 
 
-###  - ***Integración con Mercado Pago para comprar de forma segura.***
+***Integración con Mercado Pago para comprar de forma segura.***
 
-###  - ***Amplia variedad de productos.***  
-
-###  - ***Responsive Web Design.***
+***Amplia variedad de productos.***  
+***Responsive Web Design.***
 <div align="center">
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/43177d03-c7b1-4b92-8c05-a5aa55a3175a">
 </div>
 
-###  - ***Formulario de Contacto para sugerencias o feedback.***
+***Formulario de Contacto para sugerencias o feedback.***
 <div align="center">
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/f971f99a-a699-43bc-a9c7-e5de757295aa">
 </div>
 
-###  - ***Login seguro con correo electrónico.***
+***Login seguro con correo electrónico.***
 <div align="center">
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/973678e7-a361-4c76-933e-f1d57bcc8198">
 </div>
