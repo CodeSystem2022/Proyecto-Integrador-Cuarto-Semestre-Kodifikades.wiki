@@ -1,4 +1,3 @@
-# ¡Bienvenidos a la Wiki del grupo **Kodifikades**!
 ![wiki](https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/e73956b5-0718-4105-93c2-6a39f97a05c5)
 
 # Proyecto: Craft-Beer
