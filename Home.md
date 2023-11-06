@@ -6,7 +6,6 @@
 
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/71c5cb69-bf18-48a8-a53e-8882a256ad21" width="100" height="90"/>
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/e8b2126f-bc39-49cf-8dce-daec19a0db67" width="90" height="90"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original-wordmark.svg" width="100" height="90"/>
 <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original-wordmark.svg" width="100" height="90"/>
 <img src="https://cdn.worldvectorlogo.com/logos/next-js.svg" width="100" height="90"/>
 <img src="https://raw.githubusercontent.com/saadeghi/files/main/daisyui/logo.svg" width="100" height="90"/>
