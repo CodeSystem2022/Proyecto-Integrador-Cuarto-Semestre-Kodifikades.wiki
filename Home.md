@@ -9,7 +9,7 @@
 - :white_check_mark: Juan Cruz Reche <br>
 - :white_check_mark: Nicolás Ortiz <br>
 
-## <img src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/c669f2ce-2170-442b-b6f1-d34ab3ae599c" alt="Express" width="50" height="50"></img> Tecnologías Utilizadas
+## <img src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/c669f2ce-2170-442b-b6f1-d34ab3ae599c" alt="Express" width="50" height="50"></img> Tecnologías Utilizadas en el Proyecto
 
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/71c5cb69-bf18-48a8-a53e-8882a256ad21" width="100" height="90"/>
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/e8b2126f-bc39-49cf-8dce-daec19a0db67" width="90" height="90"/>
