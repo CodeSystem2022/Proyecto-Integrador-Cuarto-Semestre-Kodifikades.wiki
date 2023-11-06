@@ -118,7 +118,7 @@ _**Nota**: en caso de que el puerto se encuentre ocupado seleccionar otro._
 
 ## <img width="60" height="60" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/adcf4b53-342d-46c9-bb5d-94f6a6415490" alt="boy"/>  Gracias
 
-**¡¡¡ Muchas gracias por leer nuestra Wiki !!!**
+**¡Muchas gracias por leer nuestra Wiki!**
 
 <div align="center">
     <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/9addb16f-db4b-4b69-94e9-6d705cad5b5e">
