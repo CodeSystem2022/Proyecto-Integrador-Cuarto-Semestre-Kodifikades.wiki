@@ -116,3 +116,17 @@ _**Nota**: en caso de que el puerto se encuentre ocupado seleccionar otro._
 </div>
 
 
+<div align="center">
+    <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/9addb16f-db4b-4b69-94e9-6d705cad5b5e">
+</div>
+
+
+
+
+---
+
+<div align="center">
+  <a href="https://www.frsr.utn.edu.ar/">
+    <img src="https://utn.edu.ar/images/logo-utn.png" alt="Logo UTN" width="200">
+  </a>
+</div>
