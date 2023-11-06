@@ -36,7 +36,11 @@ npm install
 ```
 npm run dev
 ```
-3. Abrir el navegador y dirigirse a http://localhost:3000
+3. Abrir el navegador y dirigirse a: 
+```
+http://localhost:3000
+```  
+_**Nota**: en caso de que el puerto se encuentre ocupado seleccionar otro._
 
 ## <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/67fdfca5-59a7-478d-be4f-948cbb0370f3" width="70" height="70"/>  Características Principales 
 
