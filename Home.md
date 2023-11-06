@@ -20,3 +20,18 @@
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/aae48380-d1cc-4ff3-bafa-0f1f1fee76b2" width="80" height="80"/>
 
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/49338daa-80c7-4324-a3e2-cc863fbec9f7" width="95" height="80"/>
+
+## Instalación  
+
+1. Abrir una terminal en el _**directorio raiz**_ del proyecto y correr el siguiente comando:
+```
+npm install
+```
+2. Luego de la instalación de los componentes necesarios, ejecutar:
+```
+npm run dev
+```
+
+
+
+
