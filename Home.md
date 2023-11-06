@@ -47,7 +47,7 @@ _**Nota**: en caso de que el puerto se encuentre ocupado seleccionar otro._
 
 
 
-###  - ***Interfaz moderna y minimalista.***
+####  - ***Interfaz moderna y minimalista.***
 <div align="center">
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/9c209d8b-94b3-4dcc-9da6-778ab18d1da5">
 </div>
