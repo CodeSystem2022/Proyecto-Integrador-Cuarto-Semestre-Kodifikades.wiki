@@ -57,6 +57,35 @@ _**Nota**: en caso de que el puerto se encuentre ocupado seleccionar otro._
 </div> 
 
 
+## <img width="45" height="45" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/d87f803a-9f8f-434c-ad5e-ac76abb4e086"/>  Colores y Tipografía
+
+**Colores Utilizados**  
+
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/35a21a66-fd4a-48ac-8012-9e0bed74e8f1">
+</div>
+
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/93bb4b5a-4d76-489b-83d2-7c27fe33c54f">
+</div>
+
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/550c2f37-e650-490d-951f-bdd786b397f2">
+</div>  
+
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/93da9ba4-7f46-4769-a4d5-ebaac05584d4">
+</div>
+
+
+**Tipografía "Inter"**  
+
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/4fe18ccc-b0ae-44a7-be85-d8bc16323cf3">
+</div>
+
+
+
 ## <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/67fdfca5-59a7-478d-be4f-948cbb0370f3" width="70" height="70"/>  Características Principales 
 
 
