@@ -120,6 +120,8 @@ _**Nota**: en caso de que el puerto se encuentre ocupado seleccionar otro._
 
 **¡Muchas gracias por leer nuestra Wiki!**
 
+Equipo Kodikikades ❤️ 
+
 <div align="center">
     <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/9addb16f-db4b-4b69-94e9-6d705cad5b5e">
 </div>
