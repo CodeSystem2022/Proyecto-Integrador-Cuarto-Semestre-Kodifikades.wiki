@@ -1,6 +1,11 @@
 # ¡Bienvenidos a la Wiki del grupo **Kodifikades**!
 ![wiki](https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/e73956b5-0718-4105-93c2-6a39f97a05c5)
 
+# Proyecto: Craft-Beer
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/a5e8adb4-3a3e-452e-99df-07a7c027a618">
+</div>
+
 ## <img width="60" height="60" src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/271a2759-58fd-4778-b00e-c363a1c4b6cd" alt="boy"/>  Integrantes
 
 - :white_check_mark: Miguel A. Bru Melis <br>
@@ -33,7 +38,36 @@ npm run dev
 ```
 3. Abrir el navegador y dirigirse a http://localhost:3000
 
+## <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/67fdfca5-59a7-478d-be4f-948cbb0370f3" width="70" height="70"/>  Características Principales 
 
-![craft-beer-logo-with-beer](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/8c538c9b-b302-4e37-b79b-c2a7de8f6e9e)
+
+
+
+###  - ***Interfaz moderna y minimalista.***
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/9c209d8b-94b3-4dcc-9da6-778ab18d1da5">
+</div>
+
+
+###  - ***Integración con Mercado Pago para comprar de forma segura.***
+
+###  - ***Amplia variedad de productos.***  
+
+###  - ***Responsive Web Design.***
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/43177d03-c7b1-4b92-8c05-a5aa55a3175a">
+</div>
+
+###  - ***Formulario de Contacto para sugerencias o feedback.***
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/f971f99a-a699-43bc-a9c7-e5de757295aa">
+</div>
+
+###  - ***Login seguro con correo electrónico.***
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/973678e7-a361-4c76-933e-f1d57bcc8198">
+</div>
+
+
 
 
