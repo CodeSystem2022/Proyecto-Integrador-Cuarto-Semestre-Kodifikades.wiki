@@ -41,6 +41,22 @@ http://localhost:3000
 ```  
 _**Nota**: en caso de que el puerto se encuentre ocupado seleccionar otro._
 
+
+## <img width="50" height="50" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/cbd482e6-03e0-4b2d-bcea-8a072b1e77fd"/>  Wireframes  
+
+***Desktop*** 
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/d206acdc-edaa-4f3d-8bed-4b284484487c">
+</div>  
+
+***Mobile***  
+ 
+
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/2fe37bf0-8361-4dc9-92f3-ae26de7699c6">
+</div> 
+
+
 ## <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/67fdfca5-59a7-478d-be4f-948cbb0370f3" width="70" height="70"/>  Características Principales 
 
 
@@ -70,7 +86,4 @@ _**Nota**: en caso de que el puerto se encuentre ocupado seleccionar otro._
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/973678e7-a361-4c76-933e-f1d57bcc8198">
 </div>
 
-## <img width="50" height="50" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/cbd482e6-03e0-4b2d-bcea-8a072b1e77fd"/>  Wireframes
-
-![main-desktop](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/98edc19f-70ee-4f48-854a-8808c224bc86)
 
