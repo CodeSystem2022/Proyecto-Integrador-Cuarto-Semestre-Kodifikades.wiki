@@ -1,1 +1,16 @@
-Welcome to the Proyecto-Integrador-Cuarto-Semestre-Kodifikades wiki!
+# ¡Bienvenidos a la Wiki del grupo **Kodifikades**!
+![wiki](https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/e73956b5-0718-4105-93c2-6a39f97a05c5)
+
+
+## <img src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/c669f2ce-2170-442b-b6f1-d34ab3ae599c" alt="Express" width="50" height="50"></img> Tecnologías Utilizadas
+
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/71c5cb69-bf18-48a8-a53e-8882a256ad21" width="100" height="90"/>
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/e8b2126f-bc39-49cf-8dce-daec19a0db67" width="90" height="90"/>
+<img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original-wordmark.svg" width="100" height="90"/>
+<img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original-wordmark.svg" width="100" height="90"/>
+<img src="https://cdn.worldvectorlogo.com/logos/next-js.svg" width="100" height="90"/>
+<img src="https://raw.githubusercontent.com/saadeghi/files/main/daisyui/logo.svg" width="100" height="90"/>
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/982280b8-af95-4d61-9c45-57a04b2a01d5" width="100" height="90"/>
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/aae48380-d1cc-4ff3-bafa-0f1f1fee76b2" width="80" height="80"/>
+
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/49338daa-80c7-4324-a3e2-cc863fbec9f7" width="95" height="80"/>
