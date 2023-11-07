@@ -49,7 +49,9 @@ http://localhost:3000
 _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 
 
-## <img width="50" height="50" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/cbd482e6-03e0-4b2d-bcea-8a072b1e77fd"/>  Wireframes  
+## <img width="50" height="50" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/cbd482e6-03e0-4b2d-bcea-8a072b1e77fd"/>  Diseño Para Programadores
+
+### Wireframes  
 
 ***Desktop*** 
 <div align="center">
