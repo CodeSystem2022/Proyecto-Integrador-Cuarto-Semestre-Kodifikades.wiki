@@ -22,7 +22,7 @@
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/982280b8-af95-4d61-9c45-57a04b2a01d5" width="100" height="90"/>
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/a9c335d9-1da7-44ca-bf0a-cc9b10d1a709" width="80" height="80"></img>
 
-<img src="https://assets.vercel.com/image/upload/front/favicon/vercel/180x180.png" width="80" height="80"></img>
+
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/aae48380-d1cc-4ff3-bafa-0f1f1fee76b2" width="80" height="80"/>
 <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" width="80" height="80"></img>
 <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg"  width="100" height="90"/>
