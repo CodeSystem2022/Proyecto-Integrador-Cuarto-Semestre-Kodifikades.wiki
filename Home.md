@@ -1,7 +1,10 @@
 # Proyecto: Craft-Beer
 <div align="center">
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/a5e8adb4-3a3e-452e-99df-07a7c027a618">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/f52b1d8b-ab52-47c5-9f37-0b5d19824dbc">
 </div>
+
+
+
 
 ## <img width="60" height="60" src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/271a2759-58fd-4778-b00e-c363a1c4b6cd" alt="boy"/>  Integrantes
 
