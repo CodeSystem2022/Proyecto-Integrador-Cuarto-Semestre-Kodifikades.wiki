@@ -49,14 +49,19 @@ http://localhost:3000
 _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 
 
-## <img width="50" height="50" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/cbd482e6-03e0-4b2d-bcea-8a072b1e77fd"/>  Diseño Para Programadores
+## <img width="50" height="50" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/cbd482e6-03e0-4b2d-bcea-8a072b1e77fd"/>  Diseño para Programadores
+
+### Wireframes
+### Colores
+### Fuentes
+### User Flow
+### Sitemap
+### Moodboard
 
 <div align="center">
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/d206acdc-edaa-4f3d-8bed-4b284484487c">
 </div>  
 
-<h3> Mobile </h3>  
- 
 
 <div align="center">
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/2fe37bf0-8361-4dc9-92f3-ae26de7699c6">
