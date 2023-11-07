@@ -16,12 +16,12 @@
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/71c5cb69-bf18-48a8-a53e-8882a256ad21" width="100" height="90"/>
 <img src="https://github.com/Protectator/jsx-tsx-logos/blob/master/tsx-logo-512.png" width="90" height="90"/>
 <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original-wordmark.svg" width="100" height="90"/>
+<img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original-wordmark.svg" width="100" height="90"/>
 <img src="https://cdn.worldvectorlogo.com/logos/next-js.svg" width="100" height="90"/>
 <img src="https://raw.githubusercontent.com/saadeghi/files/main/daisyui/logo.svg" width="100" height="90"/>
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/982280b8-af95-4d61-9c45-57a04b2a01d5" width="100" height="90"/>
 <img src="https://assets.vercel.com/image/upload/front/favicon/vercel/180x180.png" width="80" height="80"></img>
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/aae48380-d1cc-4ff3-bafa-0f1f1fee76b2" width="80" height="80"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original-wordmark.svg" width="100" height="90"/>
 <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" width="80" height="80"></img>
 <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg"  width="100" height="90"/>
 <img src="https://vistaran-tech.s3.ap-south-1.amazonaws.com/wp-content/uploads/2022/05/13104926/nodejs-logo.png" alt="Node.js" width="100" height="100">
