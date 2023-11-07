@@ -25,10 +25,10 @@
 <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" width="80" height="80"></img>
 <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg"  width="100" height="90"/>
 <img src="https://vistaran-tech.s3.ap-south-1.amazonaws.com/wp-content/uploads/2022/05/13104926/nodejs-logo.png" alt="Node.js" width="100" height="100">
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/a41bf5e2-e27a-4423-a70e-a3e5a2b62b6d" width="95" height="95"/>
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/a41bf5e2-e27a-4423-a70e-a3e5a2b62b6d" width="90" height="90"/>
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/2048px-Visual_Studio_Code_1.35_icon.svg.png" width="80" height="80"></img>
-<img src="https://static-00.iconduck.com/assets.00/npm-icon-2048x2048-3xqnd60o.png" width="80" height="80"/>
-<img src="https://assets.vercel.com/image/upload/front/favicon/vercel/180x180.png" width="80" height="80"></img>
+<img src="https://static-00.iconduck.com/assets.00/npm-icon-2048x2048-3xqnd60o.png" width="85" height="85"/>
+<img src="https://assets.vercel.com/image/upload/front/favicon/vercel/180x180.png" width="85" height="85"></img>
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/49338daa-80c7-4324-a3e2-cc863fbec9f7" width="100" height="90"/>
 <img src="https://asset.brandfetch.io/idAnDTFapY/idYC5f2L1X.png" width="85" height="85"></img>
 
