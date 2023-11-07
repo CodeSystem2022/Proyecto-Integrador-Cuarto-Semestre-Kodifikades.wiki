@@ -30,6 +30,7 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/2048px-Visual_Studio_Code_1.35_icon.svg.png" width="80" height="80"></img>
 <img src="https://asset.brandfetch.io/idAnDTFapY/idYC5f2L1X.png" width="80" height="80"></img>
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/a9c335d9-1da7-44ca-bf0a-cc9b10d1a709" width="80" height="80"></img>
+<img src="https://assets.vercel.com/image/upload/front/favicon/vercel/180x180.png" width="80" height="80"></img>
 
 ## <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/7af7f287-1c4c-4a2f-952b-3423faa365ac" width="40" height="40"/>  Instalación  
 
