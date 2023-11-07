@@ -53,7 +53,7 @@ _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 
 ### Wireframes  
 
-***Desktop*** 
+#### ***Desktop*** 
 <div align="center">
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/d206acdc-edaa-4f3d-8bed-4b284484487c">
 </div>  
