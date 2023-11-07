@@ -3,9 +3,6 @@
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/f52b1d8b-ab52-47c5-9f37-0b5d19824dbc">
 </div>
 
-
-
-
 ## <img width="60" height="60" src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/271a2759-58fd-4778-b00e-c363a1c4b6cd" alt="boy"/>  Integrantes
 
 - :white_check_mark: Miguel A. Bru Melis <br>
@@ -32,9 +29,7 @@
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/a41bf5e2-e27a-4423-a70e-a3e5a2b62b6d" width="90" height="90"/>
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/2048px-Visual_Studio_Code_1.35_icon.svg.png" width="80" height="80"></img>
 <img src="https://asset.brandfetch.io/idAnDTFapY/idYC5f2L1X.png" width="80" height="80"></img>
-<img src="https://w7.pngwing.com/pngs/228/272/png-transparent-diagram-lucidchart-computer-icons-mind-map-text-orange-smiley-thumbnail.png" width="80" height="80"></img>
-
-
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/a9c335d9-1da7-44ca-bf0a-cc9b10d1a709" width="80" height="80"></img>
 
 ## <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/7af7f287-1c4c-4a2f-952b-3423faa365ac" width="40" height="40"/>  Instalación  
 
