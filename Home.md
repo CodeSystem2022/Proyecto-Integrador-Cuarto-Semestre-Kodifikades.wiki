@@ -28,9 +28,9 @@
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/a41bf5e2-e27a-4423-a70e-a3e5a2b62b6d" width="95" height="95"/>
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/2048px-Visual_Studio_Code_1.35_icon.svg.png" width="80" height="80"></img>
 <img src="https://static-00.iconduck.com/assets.00/npm-icon-2048x2048-3xqnd60o.png" width="80" height="80"/>
-<img src="https://asset.brandfetch.io/idAnDTFapY/idYC5f2L1X.png" width="80" height="80"></img>
 <img src="https://assets.vercel.com/image/upload/front/favicon/vercel/180x180.png" width="80" height="80"></img>
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/49338daa-80c7-4324-a3e2-cc863fbec9f7" width="100" height="80"/>
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/49338daa-80c7-4324-a3e2-cc863fbec9f7" width="100" height="90"/>
+<img src="https://asset.brandfetch.io/idAnDTFapY/idYC5f2L1X.png" width="85" height="85"></img>
 
 ## <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/7af7f287-1c4c-4a2f-952b-3423faa365ac" width="40" height="40"/>  Instalación  
 
