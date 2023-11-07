@@ -20,6 +20,8 @@
 <img src="https://cdn.worldvectorlogo.com/logos/next-js.svg" width="100" height="90"/>
 <img src="https://raw.githubusercontent.com/saadeghi/files/main/daisyui/logo.svg" width="100" height="90"/>
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/982280b8-af95-4d61-9c45-57a04b2a01d5" width="100" height="90"/>
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/a9c335d9-1da7-44ca-bf0a-cc9b10d1a709" width="80" height="80"></img>
+
 <img src="https://assets.vercel.com/image/upload/front/favicon/vercel/180x180.png" width="80" height="80"></img>
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/aae48380-d1cc-4ff3-bafa-0f1f1fee76b2" width="80" height="80"/>
 <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" width="80" height="80"></img>
@@ -30,7 +32,6 @@
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/a41bf5e2-e27a-4423-a70e-a3e5a2b62b6d" width="90" height="90"/>
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/2048px-Visual_Studio_Code_1.35_icon.svg.png" width="80" height="80"></img>
 <img src="https://asset.brandfetch.io/idAnDTFapY/idYC5f2L1X.png" width="80" height="80"></img>
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/a9c335d9-1da7-44ca-bf0a-cc9b10d1a709" width="80" height="80"></img>
 
 
 ## <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/7af7f287-1c4c-4a2f-952b-3423faa365ac" width="40" height="40"/>  Instalación  
