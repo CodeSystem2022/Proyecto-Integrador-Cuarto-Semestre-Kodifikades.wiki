@@ -14,7 +14,7 @@
 ## <img src="https://github.com/CodeSystem2022/Kodifikades_Cuarto_Semestre/assets/81488933/c669f2ce-2170-442b-b6f1-d34ab3ae599c" alt="Express" width="50" height="50"></img>  Tecnologías Utilizadas
 
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/71c5cb69-bf18-48a8-a53e-8882a256ad21" width="100" height="90"/>
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/e8b2126f-bc39-49cf-8dce-daec19a0db67" width="90" height="90"/>
+<img src="https://github.com/Protectator/jsx-tsx-logos/blob/master/tsx-logo-512.png" width="90" height="90"/>
 <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original-wordmark.svg" width="100" height="90"/>
 <img src="https://cdn.worldvectorlogo.com/logos/next-js.svg" width="100" height="90"/>
 <img src="https://raw.githubusercontent.com/saadeghi/files/main/daisyui/logo.svg" width="100" height="90"/>
