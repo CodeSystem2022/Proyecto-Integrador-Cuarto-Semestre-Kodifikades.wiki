@@ -52,7 +52,18 @@ _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 ## <img width="50" height="50" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/cbd482e6-03e0-4b2d-bcea-8a072b1e77fd"/>  Diseño para Programadores
 
 ### Wireframes
+#### Desktop
 ![DESKTOP_INICIO](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/f3cedde3-1124-4a55-ae67-06212a638b22)
+
+![DESKTOP_PRODUCTOS](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/efa94c15-d7e7-408e-b400-aeffbb352736)
+
+![DESKTOP_KODIFIKADES](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/7e011e71-081f-4f21-9d28-536ee72d5d6d)
+
+![DESKTOP_CONTACTO](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/ce8517fe-2b9b-479d-bb30-1561860a960d)
+
+![DESKTOP_LOGIN](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/220cc3a2-ef1c-46a8-a883-6e3b55a9d1ce)
+
+
 
 
 ### Colores
