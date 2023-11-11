@@ -131,19 +131,19 @@ _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 ## <img width="65" height="65" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/78adca4d-546f-412b-b819-0ee191f93c0a" alt="boy"/>  Enlaces
 
 
-* <div>
+ <div>
      <a href="https://www.figma.com/file/HdPcvqhc01OaWTMU6OWOA8/KODIFIKADES---CRAFT-BEER?type=design&node-id=95%3A1459&mode=design&t=INVF9GvQt6Uh7Pr6-1">
    FIGMA
   </a>
 </div>
 
-* <div>
+ <div>
      <a href="https://miro.com/app/board/uXjVNRldjGk=/?share_link_id=635329975869">
    MIRO
   </a>
 </div>
 
-* <div>
+ <div>
      <a href="">
    DISEÑO - PDF
   </a>
