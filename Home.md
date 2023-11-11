@@ -136,7 +136,7 @@ _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 
  ☑️ [PDF DISEÑO](https://miro.com/app/board/uXjVNRldjGk=/?share_link_id=635329975869)
 
- ☑️ [VIDEO PRESENTACIÓN](https://miro.com/app/board/uXjVNRldjGk=/?share_link_id=635329975869)
+ ☑️ [VIDEO PRESENTACIÓN](https://youtu.be/rW2IVxflPh4)
 
 
 ## <img width="60" height="60" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/adcf4b53-342d-46c9-bb5d-94f6a6415490" alt="boy"/>  Gracias
