@@ -78,12 +78,11 @@ _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/ad12ea4a-29dd-43e3-aaec-11381e89c437">
 </div> 
 
-
-
-
-
-
 ### Colores
+![COLORES](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/ccf98458-72cf-405c-8ac4-6197b54cb87c)
+
+
+
 ### Fuentes
 ### User Flow
 ### Sitemap
