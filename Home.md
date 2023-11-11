@@ -48,8 +48,7 @@ http://localhost:3000
 ```  
 _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 
-
-## <img width="50" height="50" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/cbd482e6-03e0-4b2d-bcea-8a072b1e77fd"/>  Diseño para Programadores
+## <img width="45" height="45" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/d87f803a-9f8f-434c-ad5e-ac76abb4e086"/>  Diseño Para Programadores
 
 ### Wireframes
 #### Desktop
@@ -81,78 +80,52 @@ _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 ### Colores
 ![COLORES](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/ccf98458-72cf-405c-8ac4-6197b54cb87c)
 
-
-
 ### Fuentes
+![FUENTE_INTER](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/4f583a12-2fe2-46a2-918f-95fdcead5e80)
+
+![FUENTE_INTER_SIZE](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/3731efa6-694d-4f9a-a851-c4e8cd7e6940)
+
 ### User Flow
-### Sitemap
+
+![USER_FLOW](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/1aaf6911-e7bd-4202-8162-1ff52ef0be0e)
+
+### Site Map
+
+![SITE_MAP](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/ad1781c5-460a-4a78-81a1-ba73dfd41925)
+
+### Moodboard
+
+![MOODBOARD](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/89d96b63-8c81-4e31-9379-ad516764ee18)
+
+
+## <img width="50" height="50" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/cbd482e6-03e0-4b2d-bcea-8a072b1e77fd"/>  Producto Final
+
+### Desktop
+
+![FINAL_DESKTOP_INICIO](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/5ecc5141-ac5b-4b53-b504-09ff0e75e65f)
+
+![FINAL_DESKTOP_PRODUCTOS](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/25dbdc4d-4a7e-4341-b4b7-4f22e6f8d98e)
+
+![FINAL_DESKTOP_KODIFIKADES](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/bb9c1464-87d8-4933-a6d1-8b3105e760a0)
+
+![FINAL_DESKTOP_CONTACTO](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/63e7cb6d-1b82-40c3-875f-82a489a6b358)
+
+![FINAL_DESKTOP_LOGIN](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/dd929139-f1a6-46b0-80d2-08ee65605b08)
+
+### Mobile
 
 <div align="center">
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/d206acdc-edaa-4f3d-8bed-4b284484487c">
-</div>  
-
-
-<div align="center">
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/2fe37bf0-8361-4dc9-92f3-ae26de7699c6">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/6002e3eb-1883-46b1-83fe-248728c2f66f">
 </div> 
 
-
-## <img width="45" height="45" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/d87f803a-9f8f-434c-ad5e-ac76abb4e086"/>  Colores y Tipografía
-
-**Colores Utilizados**  
-
 <div align="center">
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/35a21a66-fd4a-48ac-8012-9e0bed74e8f1">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/928f5183-0974-4914-8edc-ec4e24088ab8">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/c1dce842-2e56-4dbd-b1c3-a4943281f363">
 </div>
 
 <div align="center">
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/93bb4b5a-4d76-489b-83d2-7c27fe33c54f">
-</div>
-
-<div align="center">
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/550c2f37-e650-490d-951f-bdd786b397f2">
-</div>  
-
-<div align="center">
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/93da9ba4-7f46-4769-a4d5-ebaac05584d4">
-</div>
-
-
-**Tipografía "Inter"**  
-
-<div align="center">
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/4fe18ccc-b0ae-44a7-be85-d8bc16323cf3">
-</div>
-
-
-
-## <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/67fdfca5-59a7-478d-be4f-948cbb0370f3" width="70" height="70"/>  Características Principales 
-
-
-
-
-***Interfaz moderna y minimalista.***
-<div align="center">
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/9c209d8b-94b3-4dcc-9da6-778ab18d1da5">
-</div>
-
-
-***Integración con Mercado Pago para comprar de forma segura.***
-
-***Amplia variedad de productos.***  
-***Responsive Web Design.***
-<div align="center">
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/43177d03-c7b1-4b92-8c05-a5aa55a3175a">
-</div>
-
-***Formulario de Contacto para sugerencias o feedback.***
-<div align="center">
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/f971f99a-a699-43bc-a9c7-e5de757295aa">
-</div>
-
-***Login seguro con correo electrónico.***
-<div align="center">
-<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/973678e7-a361-4c76-933e-f1d57bcc8198">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/9e9e3f8b-b9b0-4e1b-913d-4143452dc8cc">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/61ad4c92-a8fe-42f4-86ec-ac86f7528b7">
 </div>
 
 
