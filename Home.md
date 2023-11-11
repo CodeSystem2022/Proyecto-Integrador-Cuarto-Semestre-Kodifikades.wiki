@@ -50,8 +50,8 @@ _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 
 ## <img width="45" height="45" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/d87f803a-9f8f-434c-ad5e-ac76abb4e086"/>  Diseño Para Programadores
 
-### Wireframes
-#### Desktop
+## Wireframes
+### Desktop
 ![DESKTOP_INICIO](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/f3cedde3-1124-4a55-ae67-06212a638b22)
 
 ![DESKTOP_PRODUCTOS](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/efa94c15-d7e7-408e-b400-aeffbb352736)
@@ -62,7 +62,7 @@ _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 
 ![DESKTOP_LOGIN](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/220cc3a2-ef1c-46a8-a883-6e3b55a9d1ce)
 
-#### Mobile
+### Mobile
 <div align="center">
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/32cbf3b6-35dc-4237-84ec-1ab816813fd3">
 </div> 
