@@ -63,6 +63,23 @@ _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 
 ![DESKTOP_LOGIN](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/220cc3a2-ef1c-46a8-a883-6e3b55a9d1ce)
 
+#### Mobile
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/32cbf3b6-35dc-4237-84ec-1ab816813fd3">
+</div> 
+
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/381af32f-6676-4b8d-8145-781134f90da7">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/d68cf8b1-db8b-43fb-b301-907cf5c362b8">
+</div> 
+
+<div align="center">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/1b372400-fbeb-4ef4-b6dd-52f0d118e6fe">
+<img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/ad12ea4a-29dd-43e3-aaec-11381e89c437">
+</div> 
+
+
+
 
 
 
