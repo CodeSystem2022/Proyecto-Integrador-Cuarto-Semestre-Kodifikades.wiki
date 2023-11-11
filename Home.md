@@ -52,6 +52,9 @@ _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 ## <img width="50" height="50" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/cbd482e6-03e0-4b2d-bcea-8a072b1e77fd"/>  Diseño para Programadores
 
 ### Wireframes
+![DESKTOP_INICIO](https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/f3cedde3-1124-4a55-ae67-06212a638b22)
+
+
 ### Colores
 ### Fuentes
 ### User Flow
