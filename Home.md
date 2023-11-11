@@ -128,6 +128,26 @@ _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/a7ec73fb-1812-4aaf-a70e-cf3c3d498ef7">
 </div>
 
+## <img width="65" height="65" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/78adca4d-546f-412b-b819-0ee191f93c0a" alt="boy"/>  Enlaces
+
+
+* <div>
+     <a href="https://www.figma.com/file/HdPcvqhc01OaWTMU6OWOA8/KODIFIKADES---CRAFT-BEER?type=design&node-id=95%3A1459&mode=design&t=INVF9GvQt6Uh7Pr6-1">
+   FIGMA
+  </a>
+</div>
+
+* <div>
+     <a href="https://miro.com/app/board/uXjVNRldjGk=/?share_link_id=635329975869">
+   MIRO
+  </a>
+</div>
+
+* <div>
+     <a href="">
+   DISEÑO - PDF
+  </a>
+</div>
 
 
 ## <img width="60" height="60" src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/adcf4b53-342d-46c9-bb5d-94f6a6415490" alt="boy"/>  Gracias
@@ -135,6 +155,8 @@ _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 _**¡Muchas gracias por leer nuestra Wiki!**_
 
 Equipo **Kodifikades** ❤️
+
+
 
 <div align="center">
     <img src="https://github.com/CodeSystem2022/Proyecto-Integrador-Cuarto-Semestre-Kodifikades/assets/81488933/9addb16f-db4b-4b69-94e9-6d705cad5b5e">
