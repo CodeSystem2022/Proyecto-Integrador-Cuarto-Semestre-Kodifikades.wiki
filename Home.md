@@ -134,7 +134,7 @@ _**Nota**: en caso de que el puerto se encuentre ocupado, seleccionar otro._
 
  ☑️ [MIRO](https://miro.com/app/board/uXjVNRldjGk=/?share_link_id=635329975869)
 
- ☑️ [PDF DISEÑO](https://miro.com/app/board/uXjVNRldjGk=/?share_link_id=635329975869)
+ ☑️ [PDF DISEÑO](https://drive.google.com/file/d/1aURfx_V2HT_ZoVIm2lZhBj7hkFHR0ron/view?usp=sharing)
 
  ☑️ [VIDEO PRESENTACIÓN](https://youtu.be/rW2IVxflPh4)
 
